@@ -25,7 +25,7 @@
     1018,
     1019
   ],
-  "last_updated": "2026-11-30T16:28:00-08:00",
+  "last_updated": "2026-11-30T19:44:52-08:00",
   "service_days": [
     {
       "callback_1115": {
@@ -453,7 +453,7 @@
     {
       "service_date": "2026-12-01",
       "weekday": "Tuesday",
-      "evening_check": "2026-11-30T17:55:00-08:00",
+      "evening_check": "2026-11-30T19:44:52-08:00",
       "table_last_updated": "2026-11-30T16:28:00-08:00",
       "evening": {
         "called_0830": [
@@ -482,8 +482,7 @@
           1012
         ],
         "excused": [],
-        "location": "Hall of Justice and Records 400 COUNTY CENTER,Redwood City,CA 94063 [Directions]",
-        "called_other": {}
+        "location": "Hall of Justice and Records 400 COUNTY CENTER,Redwood City,CA 94063 [Directions]"
       },
       "callback_1115": {
         "checked": false,
