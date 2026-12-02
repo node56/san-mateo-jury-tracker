@@ -25,7 +25,7 @@
     1018,
     1019
   ],
-  "last_updated": "2026-12-01T11:20:28-08:00",
+  "last_updated": "2026-12-01T18:05:22-08:00",
   "service_days": [
     {
       "callback_1115": {
@@ -514,6 +514,49 @@
         ],
         "call_back_remaining": [],
         "note": "13 group(s) excused (1000\u20131012); 7 group(s) called to report: [1013, 1014, 1015, 1016, 1017, 1018, 1019]."
+      }
+    },
+    {
+      "service_date": "2026-12-02",
+      "weekday": "Wednesday",
+      "evening_check": "2026-12-01T18:05:22-08:00",
+      "table_last_updated": "2026-12-01T16:18:00-08:00",
+      "evening": {
+        "called_0830": [
+          1000,
+          1001,
+          1002,
+          1003
+        ],
+        "called_0930": [],
+        "callback": [
+          1008,
+          1009,
+          1010,
+          1011,
+          1012,
+          1013,
+          1014,
+          1015,
+          1016,
+          1017,
+          1018,
+          1019
+        ],
+        "excused": [],
+        "location": "Hall of Justice and Records 400 COUNTY CENTER,Redwood City,CA 94063 [Directions]",
+        "called_other": {
+          "10:00 AM": [
+            1004,
+            1005,
+            1006,
+            1007
+          ]
+        }
+      },
+      "callback_1115": {
+        "checked": false,
+        "note": "Not checked."
       }
     }
   ],
