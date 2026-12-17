@@ -25,7 +25,7 @@
     1018,
     1019
   ],
-  "last_updated": "2026-12-17T11:20:36-08:00",
+  "last_updated": "2026-12-17T14:53:50-08:00",
   "service_days": [
     {
       "callback_1115": {
@@ -1242,7 +1242,7 @@
       },
       "callback_1115": {
         "checked": true,
-        "checked_at": "2026-12-17T11:20:36-08:00",
+        "checked_at": "2026-12-17T14:53:50-08:00",
         "table_last_updated": "2026-12-17T11:16:00-08:00",
         "excused": [
           1000,
