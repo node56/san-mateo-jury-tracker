@@ -25,7 +25,7 @@
     1018,
     1019
   ],
-  "last_updated": "2026-12-17T18:05:25-08:00",
+  "last_updated": "2026-12-17T23:57:43-08:00",
   "service_days": [
     {
       "callback_1115": {
@@ -1274,7 +1274,7 @@
     {
       "service_date": "2026-12-18",
       "weekday": "Friday",
-      "evening_check": "2026-12-17T18:05:25-08:00",
+      "evening_check": "2026-12-17T23:57:43-08:00",
       "table_last_updated": "2026-12-17T17:04:00-08:00",
       "evening": {
         "called_0830": [],
